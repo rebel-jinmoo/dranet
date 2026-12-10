@@ -1,0 +1,23 @@
+pkg/inventory/db.go
+  s_347da9a67d07e4::t_96e7c670c06943 115-116,198,1009
+pkg/inventory/pci.go
+  s_347da9a67d07e4::t_890f3ccb27e451 136-137,149,151
+pkg/inventory/pci_test.go
+  s_347da9a67d07e4::t_56ab5d46c0b958 209,212-213,248-249,251-256,258-259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1578bd3f54994f96f4b944636276f1337931b6c7",
+  "prompts": {},
+  "sessions": {
+    "s_347da9a67d07e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "996c0eea-ccf3-4126-af9a-82daa13d8ac0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "rebel-jinmoo <jinmoo_seok@rebellions.ai>"
+    }
+  }
+}
