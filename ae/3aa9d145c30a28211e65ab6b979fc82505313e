@@ -1,0 +1,25 @@
+examples/vfio/README.md
+  s_347da9a67d07e4::t_c23573b51f1b03 15,20-21,27,38-41
+examples/vfio/vfio.yaml
+  s_347da9a67d07e4::t_c363a9c8dc8600 22,44,54
+site/content/docs/concepts/vfio.md
+  s_347da9a67d07e4::t_f04747ba8593a7 19-20,25-28,46,48-49,61,63-65,67,91,108-111,119-122
+site/content/docs/user/interface-configuration.md
+  s_347da9a67d07e4::t_52af2c4c5767c8 31-32,288,291-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ae3aa9d145c30a28211e65ab6b979fc82505313e",
+  "prompts": {},
+  "sessions": {
+    "s_347da9a67d07e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "996c0eea-ccf3-4126-af9a-82daa13d8ac0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "rebel-jinmoo <jinmoo_seok@rebellions.ai>"
+    }
+  }
+}
