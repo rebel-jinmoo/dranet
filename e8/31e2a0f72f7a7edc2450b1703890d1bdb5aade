@@ -1,0 +1,25 @@
+pkg/driver/pod_device_config.go
+  s_347da9a67d07e4::t_78bb6b89b65016 153-154,360-363,369,371-374,376-389,398
+pkg/driver/pod_device_config_bolt.go
+  s_347da9a67d07e4::t_1205fa3b90d75b 214-231
+pkg/driver/pod_device_config_bolt_test.go
+  s_347da9a67d07e4::t_65d8c40f2ddba4 246-280
+pkg/driver/pod_device_config_test.go
+  s_347da9a67d07e4::t_9683292eea301a 325-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e831e2a0f72f7a7edc2450b1703890d1bdb5aade",
+  "prompts": {},
+  "sessions": {
+    "s_347da9a67d07e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "996c0eea-ccf3-4126-af9a-82daa13d8ac0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "rebel-jinmoo <jinmoo_seok@rebellions.ai>"
+    }
+  }
+}
