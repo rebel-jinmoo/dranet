@@ -1,0 +1,16 @@
+pkg/apis/config_merge.go
+  h_0d9636bcc3de06 50
+pkg/apis/config_merge_test.go
+  h_0d9636bcc3de06 590-600,611
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "22f071c663f6d731ed398b733c3da478c5bee6a1",
+  "prompts": {},
+  "humans": {
+    "h_0d9636bcc3de06": {
+      "author": "rebel-jinmoo <jinmoo_seok@rebellions.ai>"
+    }
+  }
+}
