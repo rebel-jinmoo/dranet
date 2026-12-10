@@ -1,0 +1,21 @@
+pkg/apis/types.go
+  s_347da9a67d07e4::t_cfca35b1e16315 48-50
+pkg/apis/attributes.go
+  s_347da9a67d07e4::t_93aa3d8845baa9 51-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3c46ad3594f8b1a4bb52c8e79391f352a22fe228",
+  "prompts": {},
+  "sessions": {
+    "s_347da9a67d07e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "996c0eea-ccf3-4126-af9a-82daa13d8ac0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "rebel-jinmoo <jinmoo_seok@rebellions.ai>"
+    }
+  }
+}
