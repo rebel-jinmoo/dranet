@@ -1,0 +1,22 @@
+pkg/driver/dra_hooks.go
+  s_347da9a67d07e4::t_bb7f564025aab0 258-272
+  s_347da9a67d07e4::t_aab2c5f9c3b9ec 359
+pkg/driver/vfio.go
+  s_347da9a67d07e4::t_2aeaf9531287a7 302-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "98b81a63ca310e166a8f6e07185b0aa7be110ab8",
+  "prompts": {},
+  "sessions": {
+    "s_347da9a67d07e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "996c0eea-ccf3-4126-af9a-82daa13d8ac0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "rebel-jinmoo <jinmoo_seok@rebellions.ai>"
+    }
+  }
+}
